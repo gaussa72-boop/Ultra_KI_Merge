@@ -16,3 +16,14 @@ This repository is the central project catalogue and shared integration cockpit 
 
 ## Current integration boundary
 The central cockpit is a registry and navigation/integration layer. A catalogue entry does not mean that source code has been physically merged, that an autonomous agent is running, or that a deployment is healthy. State these distinctions clearly.
+
+## Cross-site and administration integration (required)
+11. For each project, identify its functional category and the existing websites/apps that are genuinely relevant. Add reciprocal navigation links only where the destination is appropriate; do not add unrelated cross-promotions.
+12. Register the project in the relevant administration webapps, including Ultima, with its verified repository, live URL, deployment provider/status, owner, category and management link. Keep the explicitly excluded projects out of the corresponding Ultima integrations: Rothshild, Lyca Parfum, BullRun Apparel and Sneaker.
+13. Where a project has a Telegram bot, AI service, API or shared data service, add secure links/configuration references to the appropriate management surface. Never expose tokens, private keys, database credentials or private user data in browser code or repository files.
+14. Preserve each site's individual visual identity. Use consistent labels and accessible navigation patterns for cross-site links; do not replace a site's own branding with the central dashboard theme.
+15. Update and verify all affected destinations as a coordinated change. A link in the central catalogue alone is not proof that reciprocal website navigation or administration controls were integrated.
+16. For every new project, record the integration map (project -> relevant sites -> relevant admin apps -> APIs/bots -> hosting) in its project record. Mark each edge as planned, configured or verified; never present planned links as live integrations.
+
+## Fly.io deployment
+The repository includes a root Dockerfile, `fly.toml`, and a GitHub Actions deployment workflow. The workflow requires the repository Actions variable `FLY_APP_NAME` and secret `FLY_API_TOKEN`. Fly app creation and token authorization are one-time account-owner steps documented in `docs/FLY_IO_DEPLOYMENT.md`. A deployment is complete only after a successful workflow run and a healthy live service.
