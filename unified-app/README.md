@@ -7,7 +7,7 @@ https://aurealis-omnia-alliance-ai.onrender.com
 
 ## Current integrations
 - 46 repositories catalogued from the two connected GitHub accounts, including the newly registered `gaussa72-boop/ultima-cloud`.
-- 53 Render services inventoried; 35 of the 45 repositories have at least one matching service.
+- 53 Render services inventoried; 35 of the 46 repositories have at least one matching service.
 - Service links are shown only when returned by the connected Render account.
 - Ten named agent/persona profiles are available in the UI.
 - The chat frontend is wired to the Quantum KI Ultra Pro V2 `POST /api/chat` endpoint at `https://quantum-ki-ultra-pro-v2-renewed.onrender.com`.
